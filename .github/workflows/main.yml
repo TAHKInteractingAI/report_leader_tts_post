@@ -1,12 +1,7 @@
 name: SAM Bot - TTS & Post Report
 
 on:
-  # Tự động chạy lúc 07:30 sáng mỗi ngày theo giờ Việt Nam (UTC+7 = 00:30 UTC)
-  schedule:
-    - cron: '30 0 * * *'
-  # Cho phép kích hoạt thủ công từ giao diện GitHub Actions
   workflow_dispatch:
-  # Cho phép kích hoạt qua webhook từ bên ngoài (ví dụ cron-job.org) nếu cần đúng từng giây
   repository_dispatch:
     types: [run-tts-post-report]
 
